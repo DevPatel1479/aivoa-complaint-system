@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base ---------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #111827;
+  font-family: "Inter", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- Scrollbar ---------- */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 100px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* ---------- Reusable Classes ---------- */
+
+@layer components {
+
+  .container-page {
+    @apply max-w-7xl mx-auto px-4 md:px-6 lg:px-8;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-card border border-border;
+  }
+
+  .card-header {
+    @apply flex items-center justify-between mb-5;
+  }
+
+  .section-title {
+    @apply text-lg font-semibold text-text;
+  }
+
+  .label {
+    @apply text-sm font-medium text-text;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-border bg-white px-4 py-3 outline-none transition;
+  }
+
+  .input:focus {
+    @apply ring-2 ring-primary;
+  }
+
+  .btn-primary {
+    @apply rounded-xl bg-primary text-white px-5 py-3 transition hover:opacity-90;
+  }
+
+  .btn-secondary {
+    @apply rounded-xl border border-border bg-white px-5 py-3 hover:bg-slate-50;
+  }
+
+}
